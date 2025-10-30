@@ -1,0 +1,312 @@
+/* style-admin.css */
+
+/* Warna Tema Utama */
+:root {
+  --primary-color: #E91E63; /* Pink lembut (lebih dominan) */
+  --secondary-color: #F8BBD0; /* Pink muda sebagai aksen */
+  --accent-color: #880E4F; /* Pink tua untuk detail penting */
+  --bg-color: #FFF3E0; /* Kuning gading sangat lembut untuk latar belakang */
+  --text-color: #333333; /* Abu-abu gelap lembut untuk teks */
+  --border-color: #E1BEE7; /* Ungu muda untuk garis pembatas */
+  --highlight-color: #FFECB3; /* Kuning muda untuk highlight */
+}
+
+.panel-login {
+  margin-top: 15vh;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 10px; /* Lebih bulat */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Bayangan lebih halus */
+  border: 2px solid var(--border-color); /* Ungu muda */
+}
+
+.panel-heading {
+  background-color: var(--primary-color); /* Pink lembut */
+  color: white; /* Teks putih kontras */
+  border-bottom: 2px solid var(--secondary-color); /* Pink muda */
+  padding: 15px;
+  border-radius: 10px 10px 0 0;
+  font-weight: bold; /* Teks tebal */
+  text-align: center; /* Teks tengah */
+}
+
+.panel-body {
+  padding: 20px;
+  background-color: white; /* Latar belakang putih untuk kejelasan */
+}
+
+/* Base structure */
+body {
+  padding-top: 70px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color); /* Kuning gading lembut */
+}
+
+/* Global add-ons */
+.sub-header {
+  padding-bottom: 15px;
+  border-bottom: 3px dotted var(--border-color); /* Ungu muda, dotted */
+  margin-bottom: 20px;
+  color: var(--accent-color); /* Pink tua */
+  font-size: 1.5em; /* Ukuran teks lebih besar */
+}
+
+/* Top navigation */
+.navbar-fixed-top {
+  border-bottom: 2px solid var(--border-color); /* Ungu muda */
+  background-color: white; /* Navbar putih */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Bayangan tipis */
+}
+
+.navbar-brand {
+  color: var(--accent-color) !important; /* Pink tua */
+  font-weight: bold;
+  font-size: 1.2em; /* Ukuran lebih besar */
+}
+
+.navbar-nav > li > a {
+  color: var(--text-color) !important; /* Abu-abu gelap lembut */
+}
+
+.navbar-nav > li > a:hover,
+.navbar-nav > li > a:focus {
+  background-color: var(--highlight-color) !important; /* Kuning muda */
+  color: var(--accent-color) !important;
+  border-radius: 5px; /* Sedikit bulat */
+}
+
+/* Sidebar */
+.sidebar {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .sidebar {
+    position: fixed;
+    top: 71px;
+    bottom: 0;
+    left: 0;
+    z-index: 1000;
+    display: block;
+    padding: 20px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-color: white; /* Sidebar putih */
+    border-right: 2px solid var(--border-color); /* Ungu muda */
+    box-shadow: 2px 0 4px rgba(0, 0, 0, 0.05); /* Bayangan tipis */
+  }
+}
+
+/* Sidebar navigation */
+.nav-sidebar {
+  margin-right: -21px;
+  margin-bottom: 20px;
+  margin-left: -20px;
+}
+
+.nav-sidebar > li > a {
+  padding-right: 20px;
+  padding-left: 20px;
+  color: var(--text-color); /* Abu-abu gelap lembut */
+  display: flex;
+  align-items: center; /* Vertikal center icon dan text */
+}
+
+.nav-sidebar > li > a:hover,
+.nav-sidebar > li > a:focus {
+  background-color: var(--highlight-color); /* Kuning muda */
+  color: var(--accent-color); /* Pink tua */
+  border-radius: 5px;
+}
+
+.nav-sidebar > .active > a,
+.nav-sidebar > .active > a:hover,
+.nav-sidebar > .active > a:focus {
+  color: white;
+  background-color: var(--primary-color); /* Pink lembut */
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.nav-sidebar > li > a > .fa {
+  margin-right: 10px;
+  width: 20px; /* Lebar tetap untuk icon */
+  text-align: center; /* Tengah horizontal icon */
+}
+
+/* Main content */
+.main {
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05); /* Bayangan lebih kuat */
+  margin-bottom: 20px; /* Spasi bawah */
+}
+
+@media (min-width: 768px) {
+  .main {
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+}
+
+.main .page-header {
+  margin-top: 0;
+  color: var(--primary-color); /* Pink lembut */
+  border-bottom: 3px double var(--primary-color); /* Pink, double */
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* Placeholder dashboard ideas */
+.placeholders {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.placeholders h4 {
+  margin-bottom: 10px;
+  color: var(--text-color); /* Abu-abu gelap lembut */
+  opacity: 0.7; /* Sedikit transparan */
+}
+
+.placeholder {
+  margin-bottom: 20px;
+}
+
+.placeholder img {
+  display: inline-block;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Bayangan tipis */
+}
+
+/* Tambahan untuk tombol (jika ada) */
+.btn {
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease; /* Transisi halus */
+  font-size: 1em;
+}
+
+.btn-primary {
+  background-color: var(--primary-color); /* Pink lembut */
+  border: none;
+  color: white;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active,
+.btn-primary.active {
+  background-color: var(--accent-color); /* Pink tua */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Bayangan lebih kuat */
+  transform: translateY(-2px); /* Sedikit naik */
+}
+
+.btn-default {
+  color: var(--primary-color); /* Pink lembut */
+  background-color: var(--highlight-color); /* Kuning muda */
+  border: 1px solid var(--primary-color);
+}
+
+.btn-default:hover,
+.btn-default:focus,
+.btn-default:active,
+.btn-default.active {
+  color: white;
+  background-color: var(--primary-color); /* Pink lembut */
+  border-color: var(--primary-color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Alert messages */
+.alert {
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+}
+
+.alert-success {
+  background-color: #DCEDC8; /* Hijau muda */
+  border-color: #C8E6C9;
+  color: #2E7D32;
+}
+
+.alert-danger {
+  background-color: #FFCDD2; /* Merah muda */
+  border-color: #EF9A9A;
+  color: #D32F2F;
+}
+
+.alert-warning {
+  background-color: #FFECB3; /* Kuning muda */
+  border-color: #FFE082;
+  color: #F9A825;
+}
+
+/* Tables */
+.table {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  margin-bottom: 20px;
+}
+
+.table > thead > tr > th,
+.table > tbody > tr > th,
+.table > tfoot > tr > th,
+.table > thead > tr > td,
+.table > tbody > tr > td,
+.table > tfoot > tr > td {
+  border-top: 1px solid var(--border-color); /* Ungu muda */
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #F8F8F8; /* Abu-abu sangat muda */
+}
+
+/* Forms */
+.form-control {
+  border: 1px solid var(--border-color); /* Ungu muda */
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.form-control:focus {
+  border-color: var(--primary-color); /* Pink lembut */
+  outline: 0;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05), 0 0 5px rgba(233, 30, 99, 0.2); /* Fokus shadow */
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden; /* Untuk border-radius */
+}
+
+.card-header {
+  background-color: var(--secondary-color); /* Pink muda */
+  color: var(--accent-color); /* Pink tua */
+  padding: 15px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.card-body {
+  padding: 20px;
+  background-color: white;
+}
+
+.card-footer {
+  background-color: #F5F5F5;
+  padding: 10px;
+  border-top: 1px solid var(--border-color);
+  text-align: right;
+}
